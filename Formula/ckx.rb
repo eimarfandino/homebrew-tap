@@ -5,21 +5,21 @@
 class Ckx < Formula
   desc "Switch between AWS (EKS) and Azure (AKS) Kubernetes clusters from one CLI"
   homepage "https://github.com/eimarfandino/ckx"
-  version "0.0.3"
+  version "0.0.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/eimarfandino/ckx/releases/download/v0.0.3/ckx_0.0.3_darwin_amd64.tar.gz"
-      sha256 "86d5a03e55c14c2a0829e1fd0a1733ba4207862c2ecb30de578c0c8aa8ae7eed"
+      url "https://github.com/eimarfandino/ckx/releases/download/v0.0.4/ckx_0.0.4_darwin_amd64.tar.gz"
+      sha256 "fabce2ba15833f4f3c1bb9ccac3ebc5ecd09e3710deda0ee0dcbab41058cf4df"
 
       define_method(:install) do
         bin.install "ckx"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/eimarfandino/ckx/releases/download/v0.0.3/ckx_0.0.3_darwin_arm64.tar.gz"
-      sha256 "093aa7e1ea2af4ee5e2f04e5b3a99823e327a0076053e23af4cd46a170b05ed9"
+      url "https://github.com/eimarfandino/ckx/releases/download/v0.0.4/ckx_0.0.4_darwin_arm64.tar.gz"
+      sha256 "1874b3155a71ebc1e1abf2ff45bd4f7d331fde83fea4e202edec76e62c470d97"
 
       define_method(:install) do
         bin.install "ckx"
@@ -29,15 +29,15 @@ class Ckx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eimarfandino/ckx/releases/download/v0.0.3/ckx_0.0.3_linux_amd64.tar.gz"
-      sha256 "36ba0b1a589e7b3754cf7dff2763827be63cb5d607dc59c500bfd7188492fc52"
+      url "https://github.com/eimarfandino/ckx/releases/download/v0.0.4/ckx_0.0.4_linux_amd64.tar.gz"
+      sha256 "16fe75bb109f9a3cf2bd9f6ad3028437cb12dc72ae95103ec92933ca3cc3b802"
       define_method(:install) do
         bin.install "ckx"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/eimarfandino/ckx/releases/download/v0.0.3/ckx_0.0.3_linux_arm64.tar.gz"
-      sha256 "31544dc92eacd5f7cbcb9f46d5a1514b6a54bd1f88af5c28bbbd1ab12b3d2229"
+      url "https://github.com/eimarfandino/ckx/releases/download/v0.0.4/ckx_0.0.4_linux_arm64.tar.gz"
+      sha256 "13a42128cfb6fe80d75ea780841c6d793de6e5614dc51f7d84a11f6f5fc408b2"
       define_method(:install) do
         bin.install "ckx"
       end
